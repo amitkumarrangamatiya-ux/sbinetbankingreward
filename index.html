@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Page</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f2f2f2;
+}
+
+/* Header & Footer Images Full Width */
+.header-img,
+.footer-img{
+    width:100%;
+    display:block;
+}
+
+/* Main Container (Image Size Control) */
+.container{
+    width:92%;              /* thoda chhota */
+    max-width:600px;        /* fixed max width */
+    margin:20px auto;       /* center */
+    background:#ffffff;
+    padding:30px 20px;
+    box-sizing:border-box;
+    border:1px solid #cfd8dc;
+}
+
+/* Login Button */
+.login-btn{
+    width:85%;
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#1F5F75;
+    color:#fff;
+    font-size:15px;
+    font-weight:bold;
+    padding:14px;
+    border-radius:40px;
+    text-decoration:none;
+    box-shadow:0 6px 0 #8BC5D6;
+    transition:0.2s;
+}
+
+.login-btn:hover{
+    transform:translateY(2px);
+    box-shadow:0 4px 0 #8BC5D6;
+}
+
+/* Arrow */
+.arrow{
+    background:#ffffff;
+    color:#1F5F75;
+    border-radius:50%;
+    width:26px;
+    height:26px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-left:10px;
+    font-size:14px;
+    font-weight:bold;
+}
+
+/* Info Text */
+.info-text{
+    text-align:center;
+    margin-top:20px;
+    color:#1F5F75;
+    font-size:15px;
+    font-weight:bold;
+    line-height:1.6;
+}
+
+/* Links */
+.links{
+    text-align:center;
+    margin-top:20px;
+}
+
+.links a{
+    color:#1F5F75;
+    text-decoration:underline;
+    margin:0 6px;
+    font-size:13px;
+}
+
+/* Terms Box */
+.terms-box{
+    background:#e5e5e5;
+    padding:18px;
+    margin-top:20px;
+    font-size:13px;
+    line-height:1.6;
+}
+</style>
+</head>
+
+<body>
+
+<img src="header.png" class="header-img">
+
+<div class="container">
+
+    <a href="second.html" class="login-btn">
+        CONTINUE TO LOGIN
+        <span class="arrow">→</span>
+    </a>
+
+    <div class="info-text">
+        Dear Customer, OTP based login is introduced for added security
+    </div>
+
+    <div class="links">
+        <a href="#">RBI Limited Liability Policy</a> |
+        <a href="#">Privacy Statement</a> |
+        <a href="#">Disclosure</a><br><br>
+        <a href="#">Terms of Service (Terms & Conditions)</a>
+    </div>
+
+    <div class="terms-box">
+        By clicking on "Continue to Login" button, you agree to the 
+        Terms of Service (Terms & Conditions) of usage of Internet Banking.
+    </div>
+
+</div>
+
+<img src="footer1.png" class="footer-img">
+<img src="footer2.png" class="footer-img">
+
+</body>
+</html>
